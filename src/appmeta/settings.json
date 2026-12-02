@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "minutes": {
+      "type": "enum",
+      "label": "Minutes",
+      "description": "How long a session lasts. It always ends at the end of a breath out.",
+      "options": [
+        {
+          "value": "1",
+          "label": "1 min"
+        },
+        {
+          "value": "2",
+          "label": "2 min"
+        },
+        {
+          "value": "3",
+          "label": "3 min"
+        }
+      ],
+      "default": "2"
+    },
+    "pace": {
+      "type": "enum",
+      "label": "Pace",
+      "description": "Gentle: in 3 s, out 4 s, to begin with. Slower: in 4 s, out 5 s. Slowest: in 5 s, out 6 s, for older children.",
+      "options": [
+        {
+          "value": "gentle",
+          "label": "Gentle"
+        },
+        {
+          "value": "slower",
+          "label": "Slower"
+        },
+        {
+          "value": "slowest",
+          "label": "Slowest"
+        }
+      ],
+      "default": "gentle"
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "A soft sound on each breath, a tick on the count of 3, 2, 1, and a tune at the end.",
+      "default": true
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ],
+      "default": "once"
+    }
+  }
+}

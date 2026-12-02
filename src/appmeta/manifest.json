@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.huffpuff",
+  "name": "Huff and Puff",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "A calm-down tool for children: slow breaths with a dandelion, candles or a volcano to settle big feelings.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 160
+}

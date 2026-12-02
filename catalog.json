@@ -1,0 +1,20 @@
+{
+  "category": "utilities",
+  "short_description": "A calm-down tool for children: slow breaths with a dandelion, candles or a volcano to help settle big feelings.",
+  "description": "Huff and Puff is a calm-down tool for children. When a feeling gets big (anger, worry, too much excitement at bedtime), slow breathing is one of the simplest ways to settle, and a picture to breathe along with turns it into something a child wants to do. Pick a picture with the wheel, press Start, and breathe in while it fills and out while it empties, until the breaths, and the feelings, slow down.\n\n## Made for calming down\n\n- Slow, steady breaths, the breath out always the longer, which is what calms: Gentle (in 3 s, out 4 s, to begin with), Slower (in 4 s, out 5 s) or Slowest (in 5 s, out 6 s) as a child gets used to it.\n- No holds, and one big word at a time: IN, then BLOW, OUT or AHHH.\n- \"Ready\", then a big 3, 2, 1, so a child knows what comes next.\n- Sessions of 1, 2 or 3 minutes that end with a happy picture, so calming down ends on a good note.\n- A star for each day with a session, Monday to Sunday: breathing together while calm makes it easier to reach for when upset. No streaks, nothing about missed days.\n\n## Six pictures to breathe with\n\n- **Dandelion:** its seeds grow on the breath in and blow away on BLOW.\n- **Candles:** five birthday candles light one by one on the breath in, and on BLOW they go out one by one, each with a wisp of smoke.\n- **Volcano:** for volcano breaths. It rumbles and glows on a big breath in, then erupts on a loud AHHH: a safe way to let a big feeling out.\n- **Balloon:** it fills up as you breathe in and lets its air out, in little puffs, on OUT.\n- **Pinwheel:** air streams in and it spins on BLOW, slowing to a stop.\n- **Bubbles:** a soap film fills the wand, then a bubble grows, floats off and pops.\n\nEvery picture is drawn for the app and played by the BUSY Bar at 25 frames a second, and each has its own happy ending: the seeds turn into stars, confetti falls on the cake, the volcano throws coloured sparks, balloons float away.\n\n## For the grown-up\n\nThe back display tells you what to say aloud for the picture and the part of the breath (\"Blow the seeds away, slowly\"), which breath it is, the time left, and the week's stars.\n\n## Controls\n\n- **Turn the wheel:** pick a picture; during a session, show the breath count.\n- **Start/Pause:** begin; pause and go on; at the end, the same picture again.\n- **OK (press the wheel):** begin; during a session, show the breath count; at the end, back to the pictures.\n- **Back:** stop a session, or leave the app from the pictures.\n\nThe first launch shows three short tips, one for each control. Settings (on the BUSY Bar or its web page): Minutes, Pace, Sounds and Show tips.\n\nHuff and Puff needs no setup and no network: it talks only to the BUSY Bar itself. It is a picture to breathe along with, not a medical device or a therapy, and gives no health advice.\n\n## Support\n\nQuestions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-huff-and-puff/issues",
+  "changelog": "First release: a calm-down tool for children with six pictures to breathe along with (dandelion, birthday candles, volcano, balloon, pinwheel, bubbles), a big IN and BLOW, OUT or AHHH, three slow paces with no holds, sessions of 1 to 3 minutes, a happy ending for each picture, a star for each day of the week, and words to read aloud on the back display.",
+  "screenshots": [
+    "screenshots/front-2.png",
+    "screenshots/front-1.png",
+    "screenshots/front-3.png",
+    "screenshots/front-4.png",
+    "screenshots/front-5.png",
+    "screenshots/front-6.png",
+    "screenshots/front-7.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-1.png",
+    "screenshots/back-2.png",
+    "screenshots/back-3.png"
+  ]
+}
